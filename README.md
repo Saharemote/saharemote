@@ -11,7 +11,7 @@ Boise, Idaho, USA
 
 ## About Me
 
-I am a Ph.D. student in Water Resources Engineering & Science and a Graduate Research Assistant at the University of Idaho. My research primarily focuses on the intersection of hydrology, remote sensing, agriculture, geospatial data science, climate science, and machine learning.
+I am a Ph.D. student in Water Resources Engineering & Science and a Graduate Research Assistant at the University of Idaho. My research primarily focuses on the intersection of hydrology, remote sensing, and machine learning.
 
 ## Research Interests
 
