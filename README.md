@@ -26,11 +26,11 @@ I am a Ph.D. student in Water Resources Engineering & Science and a Graduate Res
 
 ## Education
 
-- **Ph.D. in Water Resources – Engineering & Science** (August 2025 – Present)  
+- **Ph.D. in Water Resources Engineering & Science** (August 2025 – Present)  
   University of Idaho, Boise, USA
 - **M.Sc. in Geoinformatics and Remote Sensing** (August 2022 – June 2024)  
   Amity University, Noida, India
-- **B.Sc. in Geography (Honours)** (July 2019 – June 2022)  
+- **B.Sc. in Geography** (July 2019 – June 2022)  
   University of Calcutta, India
 
 ---
@@ -40,31 +40,19 @@ I am a Ph.D. student in Water Resources Engineering & Science and a Graduate Res
 ### Graduate Research Assistant | University of Idaho
 *Boise, Idaho, USA · August 2025 – Present*
 
-- Assessment of ASCE standardized reference criteria for AgriMet stations using multiscale NDVI and land-use/land-cover analysis.
-- Evaluation of gridded weather datasets for reference evapotranspiration and consumptive water use estimation.
+- *Evaluation of ASCE Standardized Reference Criteria for the Pacific Northwest AgriMet Network*
+- *Evaluation of Gridded Meteorological Datasets for Reference Evapotranspiration and Consumptive Water Use*
 
-### Project Intern (Dissertation) | Indian Institute of Remote Sensing (IIRS–ISRO)
+### Research Intern (Dissertation) | Indian Institute of Remote Sensing (IIRS–ISRO)
 *Dehradun, India · December 2023 – May 2024*
 
 - Brick kiln mapping in Northwest India using ASTER imagery, Random Forest, and SVM.
 
-### GIS Project Intern (Summer) | Jawaharlal Nehru University
+### GIS Project Intern | Jawaharlal Nehru University
 *Delhi, India · June 2023 – July 2023*
 
 - Air pollution mapping in southeastern West Bengal using Kriging, IDW, and spline interpolation.
-
----
-
-## Independent Projects
-
-| Project | Methods and focus |
-| --- | --- |
-| Land-use/land-cover change and prediction | ArcGIS, Google Earth Engine, RF, SVM and CART |
-| Geospatial urban intelligence | Population, infrastructure, noise and accessibility mapping with ArcGIS and ArcPy |
-| Precision agriculture in Hooghly | Vegetation indices including NDVI, GNDVI and NDRE |
-| Groundwater potential mapping in Purulia | Analytical Hierarchy Process and remote sensing |
-| Evapotranspiration and crop water stress monitoring | Python and MODIS data |
-
+    
 ---
 
 ## Publications
@@ -98,11 +86,13 @@ I am a Ph.D. student in Water Resources Engineering & Science and a Graduate Res
 
 **Research methods:** Machine learning (RF, SVM, CART), geostatistics, satellite image analysis, spatial modeling, data visualization, and scientific communication.
 
-## Professional Service
+### Professional Activities
 
-- Graduate Student Member, American Society of Agricultural and Biological Engineers (ASABE)
-- Scientific Reviewer, *Scientific Reports* (Nature Portfolio)
+- **Journal Reviewer:** *Scientific Reports* (Springer Nature)
+- **Professional Memberships:**
+  - American Geophysical Union (AGU)
+  - American Society of Agricultural and Biological Engineers (ASABE) — Graduate Student Member
 
 ## Honors & Awards
 
-- Avista Waters of the West Scholarship, University of Idaho — Water Year 2027
+- Avista Waters of the West Scholarship, University of Idaho Water Year 2026 - 2027
