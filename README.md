@@ -26,7 +26,7 @@ I am a Ph.D. student in Water Resources Engineering & Science and a Graduate Res
 
 ## Education
 
-- **Ph.D. in Water Resources – Engineering & Science** (Present)
+- **Ph.D. in Water Resources Engineering & Science** (Present)
   - *University of Idaho, USA*
   - August 2025 – Present
 
