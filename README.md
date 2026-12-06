@@ -26,13 +26,18 @@ I am a Ph.D. student in Water Resources Engineering & Science and a Graduate Res
 
 ## Education
 
-- **Ph.D. in Water Resources Engineering & Science** (August 2025 – Present)  
-  University of Idaho, Boise, USA
-- **M.Sc. in Geoinformatics and Remote Sensing** (August 2022 – June 2024)  
-  Amity University, Noida, India
-- **B.Sc. in Geography** (July 2019 – June 2022)  
-  University of Calcutta, India
+- **Ph.D. in Water Resources – Engineering & Science** (Present)
+  - *University of Idaho, USA*
+  - August 2025 – Present
 
+- **M.Sc. in Geoinformatics and Remote Sensing**
+  - *Amity University, Noida, India*
+  - Dissertation: Satellite-Based Brick Kiln Detection Using Machine Learning in Northwest India
+  - August 2022 – June 2024
+
+- **B.Sc. in Geography**
+  - *University of Calcutta, India*
+  - July 2019 – June 2022
 ---
 
 ## Research Experience
