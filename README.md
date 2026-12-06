@@ -1,6 +1,6 @@
 # Jayashree Saha
 
-**Ph.D. Student in Water Resources – Engineering & Science**  
+**Ph.D. Student in Water Resources Engineering & Science**  
 Graduate Research Assistant @ [University of Idaho](https://www.uidaho.edu/) | Ex-Research Intern @ [IIRS–ISRO](https://www.iirs.gov.in/)
 
 Boise, Idaho, USA
